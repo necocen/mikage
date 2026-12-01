@@ -17,9 +17,9 @@ webgl = ["wgpu/webgl"]
 wgpu = "30.0.1"
 dpi = "0.1"
 winit = { version = "0.30.13", optional = true }
-egui = { version = "0.37.0", optional = true, features = ["default_fonts"] }
+egui = { version = "0.38.0", optional = true, features = ["default_fonts"] }
 # WebGL is enabled only through mikage's webgl feature; retain the other egui-wgpu defaults.
-egui-wgpu = { version = "0.37.0", optional = true, default-features = false, features = ["fragile-send-sync-non-atomic-wasm", "macos-window-resize-jitter-fix"] }
+egui-wgpu = { version = "0.38.0", optional = true, default-features = false, features = ["fragile-send-sync-non-atomic-wasm", "macos-window-resize-jitter-fix"] }
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 bytemuck = { version = "1", features = ["derive"] }
@@ -40,11 +40,11 @@ tokio = { version = "1", features = ["rt", "net", "sync", "time", "macros"], opt
 image = { version = "0.25", default-features = false, features = ["png"], optional = true }
 serde = { version = "1", features = ["derive"], optional = true }
 serde_json = { version = "1", optional = true }
-egui-winit = { version = "0.37.0", optional = true }
+egui-winit = { version = "0.38.0", optional = true }
 pollster = "1.0"
 
 [target.'cfg(target_family = "wasm")'.dependencies]
-egui-winit = { version = "0.37.0", optional = true, default-features = false, features = ["links"] }
+egui-winit = { version = "0.38.0", optional = true, default-features = false, features = ["links"] }
 web-sys = { version = "0.3", features = ["Window", "Document", "Element", "HtmlCanvasElement", "HtmlElement", "Node", "ResizeObserver", "ResizeObserverEntry", "ResizeObserverSize"] }
 wasm-bindgen = "0.2"
 wasm-bindgen-futures = "0.4"
