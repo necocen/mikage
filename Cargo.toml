@@ -14,7 +14,7 @@ agent = ["dep:image", "dep:serde", "dep:serde_json", "wgpu/serde", "dep:axum", "
 webgl = ["wgpu/webgl"]
 
 [dependencies]
-wgpu = "30.0.1"
+wgpu = "31.0.0"
 dpi = "0.1"
 winit = { version = "0.30.13", optional = true }
 egui = { version = "0.37.0", optional = true, features = ["default_fonts"] }
